@@ -1,0 +1,16 @@
+# Credentials — never commit
+gcp-key.json
+gcp_key
+gcp_key.pub
+
+# Vagrant local state
+.vagrant/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Pipeline output
+*.parquet
+resultado_analise.csv
